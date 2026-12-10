@@ -146,14 +146,17 @@ Eradication of Hardcoded Physics: All environmental constants (Kelvin zero abso
 Validated under hyper-dynamic propeller loads and extreme acoustic sensor streams:
 Marine_Acoustic_Stream Ingestion: 120,000 High-Frequency Snapshots | MAE: 0.00 Snapshots | Transient Rejection: 100%
 Airworthiness Profile: The integrated adaptive deadband and asynchronous shock filter successfully neutralized 100% of false alarms induced by transient operational maneuvering noise, confining error skewed targets uniquely to absolute conservative fail-safe zones.
--------------------------------------------------------------------------------------------------------------------------------------------------------
----------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------------------------------------——————————————————-
 ## Verification of Temporal and Functional Determinism
 
-I verified the suite modules on a Cortex-M3 platform (STM32F103) in bare-metal configuration, both with interrupts disabled during pure timing measurements and with interrupts enabled.  
-The recorded WCET remains stable and is not exceeded over long consecutive sequences and under extreme loads; execution variability is extremely contained after the warm-up phase.  
-Identical inputs produce identical outputs; I found no divergence or invalid values over prolonged sequences.  
+I verified the suite modules on a Cortex-M3 platform (STM32F103) and on a Cortex-M7 platform (STM32F767ZI) in bare-metal configuration, both with interrupts disabled during pure timing measurements and with interrupts enabled.
+
+On the Cortex-M7 the critical function was also tested with the code placed in RAM to maximize determinism. The results on the Cortex-M7 with code in RAM confirm a further improvement in determinism compared to cache-enabled execution.
+
+The recorded WCET is flat and is not exceeded over long consecutive sequences and under extreme loads; execution variability is extremely contained after the warm-up phase.
+Identical inputs produce identical outputs; I found no divergence or invalid values over prolonged sequences.
 The static memory footprint is respected. The modules are suitable for hard real-time contexts.
+
 ---------------------------------------------------------------------------------------------------------------------
 ⚖️ Intellectual Property & Legal Notice
 
