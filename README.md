@@ -157,6 +157,10 @@ The recorded WCET is flat and is not exceeded over long consecutive sequences an
 Identical inputs produce identical outputs; I found no divergence or invalid values over prolonged sequences.
 The static memory footprint is respected. The modules are suitable for hard real-time contexts.
 
+Cross-Platform Predictive Output Consistency
+
+The predictive validation datasets were also executed on the physical STM32F767ZI Cortex-M7 target and compared against the corresponding PC execution results. The predictive outputs obtained on the embedded target were identical to those produced on the PC for the validated datasets, confirming functional consistency across host and embedded execution environments.
+
 ---------------------------------------------------------------------------------------------------------------------
 ⚖️ Intellectual Property & Legal Notice
 
