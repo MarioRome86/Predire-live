@@ -85,7 +85,7 @@ A MAE of 0.00 indicates that the test dataset did not contain measurable degrada
 - Identical outputs between PC and embedded target on verified datasets
 - No divergence or invalid values over prolonged sequences
 - Static memory footprint respected across all modules
-- 0% catastrophic late predictions across tested modules
+- Balanced early/late prediction distribution across tested modules
 
 ---
 
