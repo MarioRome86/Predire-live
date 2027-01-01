@@ -125,7 +125,7 @@ Static analysis: 0 critical violations (Cppcheck MISRA).
 - Predire Live™ protected via eIDAS timestamp and French copyright deposit (Copyright.eu Deposit No. 14869)
 - Novel architecture and proprietary formulations
 - Source code, mathematical formulations, and internal architecture protected as trade secrets under EU Directive 2016/943
-- Development process documented via certified email (PEC) from inception (13/08/2026)
+- Development process documented via certified email (PEC) from inception
 - Unauthorized reproduction, distribution, or reverse engineering is prohibited
 
 ---
